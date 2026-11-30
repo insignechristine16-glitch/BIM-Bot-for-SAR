@@ -1,0 +1,3 @@
+# Preserve the archived bytes and manifest hashes across platforms.
+test-set/** -text
+results/** -text
